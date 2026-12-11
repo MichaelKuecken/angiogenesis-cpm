@@ -1,16 +1,22 @@
 {
 	"data" : [
 		{
-			"name" : "Artistoo\n(baseline)",
+			"name" : "Artistoo",
 			"desc" : "Artistoo implementation of unit test 1",
 			"file" : "testdata/artistoo-test1.csv",
-			"color" : "#c61675"
+			"color" : "#84B8E0"
 		},
 		{
-			"name" : "Artistoo\n(Moore)",
-			"desc" : "Adapted Artistoo implementation with Moore neighborhoods instead of order 1 for Metropolis and order 4 for surface. This is meant to demonstrate the test can pick this up.",
-			"file" : "testdata/artistooB-test1.csv",
-			"color" : "#ff8c00"
+			"name" : "Morpheus",
+			"desc" : "morpheus",
+			"file" : "testdata/morpheus-test1.csv",
+			"color" : "#360568"
+		},
+		{
+			"name" : "CC3D",
+			"desc" : "cc3d",
+			"file" : "testdata/cc3d-test1.csv",
+			"color" : "#E4C1F9"
 		}
 	]
 }
