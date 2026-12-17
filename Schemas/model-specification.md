@@ -319,11 +319,6 @@ $$\alpha(p) = \begin{cases}
 0 & \text{otherwise}
 \end{cases} $$
 
-$$\epsilon(p) = \begin{cases}
-0 & p = p_\text{mid}\\
-\epsilon & \text{otherwise}
-\end{cases} $$
-
 where $p_\text{mid}$ = (100,100) is the grid midpoint.
 
 **Output format**

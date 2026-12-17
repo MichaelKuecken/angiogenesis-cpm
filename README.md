@@ -1,7 +1,7 @@
-# Reference model of contact ihibited angiogenenesis
+# Reference model of contact inhibited angiogenenesis
 
 ## Contributors:
-Lorenzo Veschini, James Glazier, Rahuman Sheriff, Yi Jiang, Hana Dobrovolny, Michael Kücken, Inge Wortel 
+Lorenzo Veschini, James Glazier, Rahuman Sheriff, Yi Jiang, Hana Dobrovolny, Michael Kücken, Inge Wortel, Michael Getz
 
 This repository contains high-level description and schemas to create CPM simulations of Angiogenesis based on previous work published in:
 
@@ -20,8 +20,22 @@ Tests: diffusion rate, chemotaxis, cell movement, cell-cell contact energies.
 * Scripts to analyse simulations outputs (binary images)
     * Example image outputs
     * Example data 
-* UPCOMING: Scripts to compare outputs from differnt simulation platforms  
+* Scripts to compare outputs from different simulation platforms  
 
+## Models, tests, and analysis
+- [Model specification](Schemas/model-specification.md) describes the model,
+  simulation outputs, and five reduced tests.
+- [Simulator implementations](Implementations/) contains the CompuCell3D,
+  Morpheus, and Artistoo models. See the [Artistoo setup and run
+  instructions](Implementations/artistoo/README.md) for the pinned dependency
+  and parameter sweep commands.
+- [Artistoo test instructions](UnitTests/artistoo/README.md) explain how to run
+  the reduced tests and select PDE update modes.
+- [Cross-platform analysis](Analysis/full-comparison/) extracts network
+  morphology metrics from binary simulation images and combines the resulting
+  tables. The `all-data` Make target covers the four parameter sweeps when the
+  input images are available in the expected directory layout.
+  
 ## References:
 
 R Merks et al.,

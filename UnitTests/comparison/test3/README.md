@@ -14,7 +14,7 @@ https://github.com/MichaelKuecken/angiogenesis-cpm/blob/main/Schemas/model-speci
 
 ## Setup
 
-### Using conda
+### Using conda TODO: Need to package yml for plotting env
 
 ```
 conda env create -f ../env.yml
